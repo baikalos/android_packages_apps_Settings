@@ -95,6 +95,14 @@
             settings:controller="com.android.settings.display.FoldLockBehaviorPreferenceController"
             settings:keywords="@string/keywords_fold_lock_behavior" />
 
+        <com.android.settingslib.DeviceConfigSwitchPreference
+            android:key="flip_to_screen_off"
+            android:title="@string/flip_to_screen_off_title"
+            android:summary="@string/flip_to_screen_off_summary"
+            settings:deviceConfigNamespace="attention_manager_service"
+            settings:deviceConfigKey="enable_flip_to_screen_off"
+            settings:deviceConfigDefaultValue="false" />
+
         <com.android.settingslib.RestrictedPreference
             android:key="screen_timeout"
             android:title="@string/screen_timeout"
